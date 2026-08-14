@@ -22,7 +22,7 @@ Este repositorio contiene el código fuente para un formulario de inicio de sesi
 
 1. Clona este repositorio en tu equipo:
    ```bash
-   git clone [https://github.com/josuexs59/Login-Estilo-de-Glassmorphin.git](https://github.com/josuexs59/Login-Estilo-de-Glassmorphin.git)
+   git clone https://github.com/josuexs59/Login-Estilo-de-Glassmorphin.git
    ```
 
 2. Entra en la carpeta del proyecto:
