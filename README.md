@@ -14,7 +14,6 @@ Este repositorio contiene el código fuente para un formulario de inicio de sesi
 
 * Interfaz visual moderna utilizando la propiedad `backdrop-filter` de CSS.
 * Estructura limpia y semántica en HTML5.
-* Adaptable a diferentes tamaños de pantalla (móvil y escritorio).
 * Sin dependencias ni frameworks externos.
 
 ---
