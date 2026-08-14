@@ -8,8 +8,6 @@ Este repositorio contiene el código fuente para un formulario de inicio de sesi
 
 ![Vista previa del proyecto](./preview.png)
 
-*(Asegúrate de guardar una captura de pantalla de tu proyecto en la raíz del repositorio con el nombre `preview.png`)*
-
 ---
 
 ## Características del proyecto
