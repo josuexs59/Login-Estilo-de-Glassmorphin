@@ -46,4 +46,4 @@ Este repositorio contiene el código fuente para un formulario de inicio de sesi
 Desarrollado por **josuexs59**.
 
 * GitHub: https://github.com/josuexs59
-* Canal / Plataforma: [Inserta enlace a tu canal o red principal]
+* Tiktok: https://tiktok.com/@josuexs_oficial
