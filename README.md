@@ -36,7 +36,7 @@ Este repositorio contiene el código fuente para un formulario de inicio de sesi
 
 ## Enlaces del tutorial
 
-* Video explicativo: [Inserta aquí el enlace a tu tutorial]
+* Video explicativo: https://youtu.be/BHjaQmZU-Vs
 * Demo en vivo: https://josuexs59.github.io/Login-Estilo-de-Glassmorphin/
 
 ---
